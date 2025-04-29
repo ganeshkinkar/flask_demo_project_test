@@ -1,0 +1,6 @@
+[run]
+source = flasttestapp
+omit = 
+    tests/*
+    autoapp.py
+
